@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b7fac0e1e3c82c06b43ab92adf9927d0",
+    "content-hash": "9b4a994ac4092baa16396904db8c630e",
     "packages": [
         {
             "name": "brick/math",
@@ -6064,11 +6064,11 @@
         },
         {
             "name": "webpatser/fledge-framework",
-            "version": "v13.45.0.2",
+            "version": "v13.45.0.3",
             "dist": {
                 "type": "path",
                 "url": "packages/framework",
-                "reference": "14e4674c85f23db9b7fc0df6f43049f1f8fe62da"
+                "reference": "b50dd65ba75db09f22d6231531bb243bf689db9a"
             },
             "require": {
                 "brick/math": "^0.14.2 || ^0.15 || ^0.16 || ^0.17 || ^0.18 || ^0.19 || ^0.20 || ^1.0",
@@ -6188,7 +6188,7 @@
                 "orchestra/testbench-core": "^11.6.0",
                 "pda/pheanstalk": "^7.0.0 || ^8.0.0",
                 "php-http/discovery": "^1.15",
-                "phpstan/phpstan": "2.3.5",
+                "phpstan/phpstan": "2.3.7",
                 "phpunit/phpunit": "^12.5.23 || ^13.1.7",
                 "predis/predis": "^2.3 || ^3.0",
                 "rector/rector": "2.6.3",
