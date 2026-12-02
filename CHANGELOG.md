@@ -2,6 +2,7 @@
 
 ## [Unreleased](https://github.com/webpatser/fledge/compare/v13.1.2.1...master)
 
+* Bump framework to v13.45.0.2 (Laravel v13.45.0 sync)
 * Raise the framework floor to `^13.44.1.6` (fledge-framework v13.44.1.6): Symfony `^8.1.12` security floor; the lock resolves Symfony 8.2.0 and `composer audit` is clean.
 * Bump `packages/framework` to `e02fe2b627` (fledge-framework v13.44.1.6)
 * Add `#[\Override]` to `AppServiceProvider::register()`, `User::casts()` and `UserFactory::definition()`.
