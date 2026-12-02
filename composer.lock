@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f48621ba3e1ec38433631627659af360",
+    "content-hash": "b7fac0e1e3c82c06b43ab92adf9927d0",
     "packages": [
         {
             "name": "brick/math",
@@ -700,16 +700,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.0",
+            "version": "8.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8"
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ba6574fd975ab16f87dc356729a36777c03851e8",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
                 "shasum": ""
             },
             "require": {
@@ -807,7 +807,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
             },
             "funding": [
                 {
@@ -823,8 +823,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:48:13+00:00",
-            "published-time": "2026-11-22T16:50:37+00:00"
+            "time": "2026-12-01T23:28:28+00:00",
+            "published-time": "2026-12-01T23:29:44+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1371,16 +1371,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.10",
+            "version": "2.10.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0"
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3e956235b26ea34ea721a302e27eae9a32cb9ef0",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
                 "shasum": ""
             },
             "require": {
@@ -1474,8 +1474,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-26T14:08:53+00:00",
-            "published-time": "2026-11-26T14:12:37+00:00"
+            "time": "2026-12-01T12:13:14+00:00",
+            "published-time": "2026-12-01T12:13:25+00:00"
         },
         {
             "name": "league/config",
@@ -2044,16 +2044,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
@@ -2072,13 +2072,13 @@
             "require-dev": {
                 "doctrine/dbal": "^3.6.3 || ^4.0",
                 "doctrine/orm": "^2.15.2 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^v3.87.1",
-                "kylekatarnls/multi-tester": "^2.5.3",
-                "phpmd/phpmd": "^3.0@dev",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpunit/phpunit": "^10.5.53",
-                "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -2146,8 +2146,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:32:48+00:00",
-            "published-time": "2026-10-25T14:41:05+00:00"
+            "time": "2026-12-02T10:25:43+00:00",
+            "published-time": "2026-12-02T10:36:48+00:00"
         },
         {
             "name": "nette/schema",
@@ -2311,16 +2311,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -2362,10 +2362,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00",
-            "published-time": "2026-09-13T18:53:16+00:00"
+            "time": "2026-11-28T17:47:43+00:00",
+            "published-time": "2026-11-28T17:48:41+00:00"
         },
         {
             "name": "nunomaduro/termwind",
@@ -5906,16 +5906,16 @@
         },
         {
             "name": "webpatser/fledge-fiber",
-            "version": "v13.44.1.4",
+            "version": "v13.45.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webpatser/fledge-fiber.git",
-                "reference": "2860f227fd22a7b63f45a411f34a54b7daba49a1"
+                "reference": "566c46b5e422d1e047cecb479eb0ecc9ef8f13e3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webpatser/fledge-fiber/zipball/2860f227fd22a7b63f45a411f34a54b7daba49a1",
-                "reference": "2860f227fd22a7b63f45a411f34a54b7daba49a1",
+                "url": "https://api.github.com/repos/webpatser/fledge-fiber/zipball/566c46b5e422d1e047cecb479eb0ecc9ef8f13e3",
+                "reference": "566c46b5e422d1e047cecb479eb0ecc9ef8f13e3",
                 "shasum": ""
             },
             "require": {
@@ -5946,8 +5946,8 @@
                 "phpoption/phpoption": "^1.9",
                 "phpunit/phpunit": "^13.0",
                 "pusher/pusher-php-server": "^7.2",
-                "symfony/http-client": "^7.4 || ^8.0",
-                "symfony/postmark-mailer": "^7.4 || ^8.0",
+                "symfony/http-client": "^8.1.12",
+                "symfony/postmark-mailer": "^8.1.12",
                 "vlucas/phpdotenv": "^5.6"
             },
             "suggest": {
@@ -5955,7 +5955,7 @@
                 "ext-sockets": "Lets the pgsql Postgres driver close a connection mid-statement (a pool wait timeout, a server that stopped answering) without waiting for the server",
                 "laravel/serializable-closure": "Required to pass a closure to parallel(), parallelMap() and parallelFilter(); function names and static method callables work without it (^2.0.10)",
                 "livewire/livewire": "Required for concurrent Livewire component updates (^4.4.8)",
-                "symfony/http-client": "Required for FledgeSymfonyHttpClient, which runs Symfony HTTP consumers such as the mailer's API transports on the Fledge loop (^7.4 || ^8.0)"
+                "symfony/http-client": "Required for FledgeSymfonyHttpClient, which runs Symfony HTTP consumers such as the mailer's API transports on the Fledge loop (^8.1.12)"
             },
             "type": "library",
             "extra": {
@@ -6057,24 +6057,18 @@
                 "websocket"
             ],
             "support": {
-                "source": "https://github.com/webpatser/fledge-fiber/tree/v13.44.1.4",
+                "source": "https://github.com/webpatser/fledge-fiber/tree/v13.45.0.0",
                 "issues": "https://github.com/webpatser/fledge-fiber/issues"
             },
-            "time": "2026-11-27T19:41:15+00:00"
+            "time": "2026-12-01T09:04:00+00:00"
         },
         {
             "name": "webpatser/fledge-framework",
-            "version": "v13.44.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/webpatser/fledge-framework.git",
-                "reference": "e02fe2b6279567593aef210d2facdd97d0f992b1"
-            },
+            "version": "v13.45.0.2",
             "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/webpatser/fledge-framework/zipball/e02fe2b6279567593aef210d2facdd97d0f992b1",
-                "reference": "e02fe2b6279567593aef210d2facdd97d0f992b1",
-                "shasum": ""
+                "type": "path",
+                "url": "packages/framework",
+                "reference": "14e4674c85f23db9b7fc0df6f43049f1f8fe62da"
             },
             "require": {
                 "brick/math": "^0.14.2 || ^0.15 || ^0.16 || ^0.17 || ^0.18 || ^0.19 || ^0.20 || ^1.0",
@@ -6316,7 +6310,9 @@
                 "issues": "https://github.com/webpatser/fledge-framework/issues",
                 "source": "https://github.com/webpatser/fledge-framework"
             },
-            "time": "2026-12-01T08:26:32+00:00"
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "webpatser/fledge-loop",
