@@ -2,6 +2,7 @@
 
 ## [Unreleased](https://github.com/webpatser/fledge/compare/v13.1.2.1...master)
 
+* Bump framework to v13.46.0.2 (Laravel v13.46.0 sync plus PHP 8.6 idioms; includes a fix so `Uri` keeps IPv6 hosts compressed); requires `^13.46.0.2`
 * Bump framework to v13.45.0.3 (PHPStan 2.3.7)
 * Bump framework to v13.45.0.2 (Laravel v13.45.0 sync)
 * Raise the framework floor to `^13.44.1.6` (fledge-framework v13.44.1.6): Symfony `^8.1.12` security floor; the lock resolves Symfony 8.2.0 and `composer audit` is clean.
