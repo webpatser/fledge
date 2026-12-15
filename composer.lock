@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8cbd886443a81014206b2b97b9d6f058",
+    "content-hash": "fd829cc4652382773e09b484d56b8041",
     "packages": [
         {
             "name": "brick/math",
@@ -6064,11 +6064,17 @@
         },
         {
             "name": "webpatser/fledge-framework",
-            "version": "v13.46.0.2",
+            "version": "v13.46.0.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/webpatser/fledge-framework.git",
+                "reference": "eecb423c216705e33a460138b742a46c95b1e925"
+            },
             "dist": {
-                "type": "path",
-                "url": "packages/framework",
-                "reference": "926f33f6bda8c2e19615a1408f2cdf993d49f73a"
+                "type": "zip",
+                "url": "https://api.github.com/repos/webpatser/fledge-framework/zipball/eecb423c216705e33a460138b742a46c95b1e925",
+                "reference": "eecb423c216705e33a460138b742a46c95b1e925",
+                "shasum": ""
             },
             "require": {
                 "brick/math": "^0.14.2 || ^0.15 || ^0.16 || ^0.17 || ^0.18 || ^0.19 || ^0.20 || ^1.0",
@@ -6190,7 +6196,7 @@
                 "php-http/discovery": "^1.15",
                 "phpstan/phpstan": "2.3.7",
                 "phpunit/phpunit": "^12.5.23 || ^13.1.7",
-                "predis/predis": "^2.3 || ^3.0",
+                "predis/predis": "^3.8.1",
                 "rector/rector": "2.6.3",
                 "resend/resend-php": "^1.0",
                 "symfony/cache": "^8.1.12",
@@ -6227,7 +6233,7 @@
                 "pda/pheanstalk": "Required to use the beanstalk queue driver (^7.0 || ^8.0).",
                 "php-http/discovery": "Required to use PSR-7 bridging features (^1.15).",
                 "phpunit/phpunit": "Required to use assertions and run tests (^12.5.23 || ^13.1.7).",
-                "predis/predis": "Required to use the predis connector (^2.3 || ^3.0).",
+                "predis/predis": "Required to use the predis connector (^3.8.1).",
                 "pusher/pusher-php-server": "Required to use the Pusher broadcast driver (^6.0 || ^7.0).",
                 "resend/resend-php": "Required to enable support for the Resend mail transport (^0.10.0 || ^1.0).",
                 "symfony/cache": "Required to PSR-6 cache bridge (^7.4 || ^8.0).",
@@ -6310,9 +6316,7 @@
                 "issues": "https://github.com/webpatser/fledge-framework/issues",
                 "source": "https://github.com/webpatser/fledge-framework"
             },
-            "transport-options": {
-                "relative": true
-            }
+            "time": "2026-12-15T22:57:52+00:00"
         },
         {
             "name": "webpatser/fledge-loop",
