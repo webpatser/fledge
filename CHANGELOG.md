@@ -2,6 +2,7 @@
 
 ## [Unreleased](https://github.com/webpatser/fledge/compare/v13.1.2.1...master)
 
+* Bump framework to v13.47.0.3 (security fixes in `Support\Uri`, new `php artisan fledge:audit`); requires `^13.47.0.3`; fledge-fiber floor raised to `^13.47.0.2` (HTTP server hardening, PKSA-hqcs-kxgp-5kvw)
 * Bump framework to v13.47.0.2 (Laravel v13.47.0 sync plus PHP 8.6 idioms); requires `^13.47.0.2`; fledge-fiber floor raised to `^13.47.0.1`, which keeps MariaDB JSON selectors from resetting or discarding pooled connections and retries a lost Redis handshake once
 * Bump framework to v13.46.0.3 (predis floor raised to ^3.8.1 for its security advisories; the Redis connection and broadcaster handle predis 3's refused-connection and timeout exceptions again); requires `^13.46.0.3`
 * Bump framework to v13.46.0.2 (Laravel v13.46.0 sync plus PHP 8.6 idioms; includes a fix so `Uri` keeps IPv6 hosts compressed); requires `^13.46.0.2`

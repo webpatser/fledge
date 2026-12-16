@@ -50,3 +50,6 @@ jobs:
 
       - name: Execute tests
         run: php artisan test
+
+      - name: Fledge security audit
+        run: php artisan fledge:audit
