@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "791753b99b4e2b380b71b0f60a73db9d",
+    "content-hash": "d9ff400d50194f9e2d25e2c3c836f683",
     "packages": [
         {
             "name": "brick/math",
@@ -5906,16 +5906,16 @@
         },
         {
             "name": "webpatser/fledge-fiber",
-            "version": "v13.47.0.2",
+            "version": "v13.47.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webpatser/fledge-fiber.git",
-                "reference": "1c962e3f24d71cd2a8391518b5c1e384961ebc97"
+                "reference": "989020349f580d28964125b48603097bc70fba2d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webpatser/fledge-fiber/zipball/1c962e3f24d71cd2a8391518b5c1e384961ebc97",
-                "reference": "1c962e3f24d71cd2a8391518b5c1e384961ebc97",
+                "url": "https://api.github.com/repos/webpatser/fledge-fiber/zipball/989020349f580d28964125b48603097bc70fba2d",
+                "reference": "989020349f580d28964125b48603097bc70fba2d",
                 "shasum": ""
             },
             "require": {
@@ -6057,10 +6057,10 @@
                 "websocket"
             ],
             "support": {
-                "source": "https://github.com/webpatser/fledge-fiber/tree/v13.47.0.2",
+                "source": "https://github.com/webpatser/fledge-fiber/tree/v13.47.0.3",
                 "issues": "https://github.com/webpatser/fledge-fiber/issues"
             },
-            "time": "2026-12-16T13:09:43+00:00"
+            "time": "2026-12-16T15:15:44+00:00"
         },
         {
             "name": "webpatser/fledge-framework",

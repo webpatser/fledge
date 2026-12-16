@@ -24,7 +24,7 @@
     "require": {
         "php": "^8.6",
         "laravel/tinker": "^3.0",
-        "webpatser/fledge-fiber": "^13.47.0.2",
+        "webpatser/fledge-fiber": "^13.47.0.3",
         "webpatser/fledge-framework": "^13.47.0.3"
     },
     "require-dev": {
