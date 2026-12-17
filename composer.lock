@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d9ff400d50194f9e2d25e2c3c836f683",
+    "content-hash": "6a42eba414e1af7f787aee67046b0548",
     "packages": [
         {
             "name": "brick/math",
@@ -6064,16 +6064,16 @@
         },
         {
             "name": "webpatser/fledge-framework",
-            "version": "v13.47.0.3",
+            "version": "v13.48.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webpatser/fledge-framework.git",
-                "reference": "af9c221a772cdd5230a9e6e580a4ea91990ca081"
+                "reference": "d43e98e02c0c59f7dce5bd1613ca99b6d23c15bc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webpatser/fledge-framework/zipball/af9c221a772cdd5230a9e6e580a4ea91990ca081",
-                "reference": "af9c221a772cdd5230a9e6e580a4ea91990ca081",
+                "url": "https://api.github.com/repos/webpatser/fledge-framework/zipball/d43e98e02c0c59f7dce5bd1613ca99b6d23c15bc",
+                "reference": "d43e98e02c0c59f7dce5bd1613ca99b6d23c15bc",
                 "shasum": ""
             },
             "require": {
@@ -6316,7 +6316,7 @@
                 "issues": "https://github.com/webpatser/fledge-framework/issues",
                 "source": "https://github.com/webpatser/fledge-framework"
             },
-            "time": "2026-12-16T13:21:38+00:00"
+            "time": "2026-12-17T07:51:47+00:00"
         },
         {
             "name": "webpatser/fledge-loop",
