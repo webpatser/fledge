@@ -2,6 +2,8 @@
 
 ## [Unreleased](https://github.com/webpatser/fledge/compare/v13.1.2.1...master)
 
+* Bump framework to v13.48.0.3 (ramsey/uuid replaced by webpatser/uuid behind `Fledge\Support\Uuid`; `Str::uuid()`, `orderedUuid()` and `uuid7()` now return `Fledge\Support\Uuid` instead of `Ramsey\Uuid\UuidInterface`, code importing `Ramsey\Uuid` directly must require ramsey/uuid itself or switch); requires `^13.48.0.3`
+* Raise the fledge-fiber floor to `^13.48.0.1` (league/uri replaced by native `Uri\Rfc3986\Uri`, HTTP/1 Keep-Alive timeout fix, `Fledge\Fiber\Search` deprecated in favour of webpatser/fledge-elasticsearch)
 * Bump framework to v13.48.0.2 (Laravel v13.48.0 sync plus PHP 8.6 idioms); requires `^13.48.0.2`
 * Raise the fledge-fiber floor to `^13.47.0.3` (HTTP/2 server, client and parser fixes; recommended for servers that accept HTTP/2 directly)
 * Bump framework to v13.47.0.3 (security fixes in `Support\Uri`, new `php artisan fledge:audit`); requires `^13.47.0.3`; fledge-fiber floor raised to `^13.47.0.2` (HTTP server hardening, PKSA-hqcs-kxgp-5kvw)
