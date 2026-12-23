@@ -2,6 +2,8 @@
 
 ## [Unreleased](https://github.com/webpatser/fledge/compare/v13.1.2.1...master)
 
+* Bump framework to v13.49.0.2 (Laravel v13.49.0 sync, PHP 8.6 idioms, and cache lock and concurrency limiter waits inside a fiber now go through `Sleep`, so `Sleep::fake()` sees them); requires `^13.49.0.2`
+* Raise the fledge-fiber floor to `^13.49.0.1` (`fledge-pgsql` now reports the server version like `pdo_pgsql`, so the framework's PostgreSQL version checks work)
 * Bump framework to v13.48.0.3 (ramsey/uuid replaced by webpatser/uuid behind `Fledge\Support\Uuid`; `Str::uuid()`, `orderedUuid()` and `uuid7()` now return `Fledge\Support\Uuid` instead of `Ramsey\Uuid\UuidInterface`, code importing `Ramsey\Uuid` directly must require ramsey/uuid itself or switch); requires `^13.48.0.3`
 * Raise the fledge-fiber floor to `^13.48.0.1` (league/uri replaced by native `Uri\Rfc3986\Uri`, HTTP/1 Keep-Alive timeout fix, `Fledge\Fiber\Search` deprecated in favour of webpatser/fledge-elasticsearch)
 * Bump framework to v13.48.0.2 (Laravel v13.48.0 sync plus PHP 8.6 idioms); requires `^13.48.0.2`
