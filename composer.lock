@@ -6045,16 +6045,16 @@
         },
         {
             "name": "webpatser/fledge-portable-ascii",
-            "version": "v2.0.0",
+            "version": "v2.1.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webpatser/fledge-portable-ascii.git",
-                "reference": "42c635b4be32b48c157a9f12afcc51c8f4b16ab4"
+                "reference": "2a3b594cb67b47f923ab744a71bba934abb0019d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webpatser/fledge-portable-ascii/zipball/42c635b4be32b48c157a9f12afcc51c8f4b16ab4",
-                "reference": "42c635b4be32b48c157a9f12afcc51c8f4b16ab4",
+                "url": "https://api.github.com/repos/webpatser/fledge-portable-ascii/zipball/2a3b594cb67b47f923ab744a71bba934abb0019d",
+                "reference": "2a3b594cb67b47f923ab744a71bba934abb0019d",
                 "shasum": ""
             },
             "require": {
@@ -6098,10 +6098,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webpatser/fledge-portable-ascii/issues",
-                "source": "https://github.com/webpatser/fledge-portable-ascii/tree/v2.0.0"
+                "source": "https://github.com/webpatser/fledge-portable-ascii/tree/v2.1.2.1"
             },
-            "time": "2026-11-22T13:05:04+00:00",
-            "published-time": "2026-11-22T20:00:36+00:00"
+            "time": "2026-12-28T08:03:15+00:00",
+            "published-time": "2026-12-28T08:03:49+00:00"
         },
         {
             "name": "webpatser/uuid",
