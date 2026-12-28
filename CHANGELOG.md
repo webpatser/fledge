@@ -2,6 +2,7 @@
 
 ## [Unreleased](https://github.com/webpatser/fledge/compare/v13.1.2.1...master)
 
+* Lock `nesbot/carbon` at 3.17.0, which fixes two advisories about quadratic CPU time when parsing very long input; skeleton release v13.49.0.2 (2026-12-28)
 * Lock `webpatser/fledge-portable-ascii` at v2.1.2.1 (linear-time `ASCII::remove_invisible_characters()`, bounded language cache, faster ASCII slugs). Its string methods are now `#[\NoDiscard]`: ignoring a result gives a PHP warning
 * Bump framework to v13.49.0.2 (Laravel v13.49.0 sync, PHP 8.6 idioms, and cache lock and concurrency limiter waits inside a fiber now go through `Sleep`, so `Sleep::fake()` sees them); requires `^13.49.0.2`
 * Raise the fledge-fiber floor to `^13.49.0.1` (`fledge-pgsql` now reports the server version like `pdo_pgsql`, so the framework's PostgreSQL version checks work)
